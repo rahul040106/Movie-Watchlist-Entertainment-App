@@ -20,7 +20,7 @@ Create `server/.env` from `server/.env.example` and paste your MongoDB Atlas con
 
 ```env
 PORT=5000
-MONGO_URI=mongodb+srv://rahulpatle2006:<db_password>@eticket.j5meblp.mongodb.net/movie-watchlist?retryWrites=true&w=majority&appName=eTicket
+MONGO_URI=mongodb+srv:
 CLIENT_URL=http://localhost:5173
 ```
 
